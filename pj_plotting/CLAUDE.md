@@ -24,7 +24,7 @@ pj_plotting  ──►  pj_plotting_core  ──►  pj_runtime + pj_datastore +
   `PlotMagnifier`, `CurveTracker`, `PlotLegend`, `PlotMarkersItem`, `PlotScaleDraw`, `PlotRhiCanvas` (private
   implementation in `widget/src/PlotRhi*`, shaders in `widget/shaders/`). Docking: `PlotDocker`, `TabbedPlotWidget`,
   `DockWidget`, `DockToolbar`, `PlotFocusOverlay`. Panels: `CurveEditor`, `XYCurveDialog`, `FilterEditorPanel`,
-  `ParameterForm`, `StateTransitionsController`, `StateTransitionsDockWidget`.
+  `ParameterForm`, `PlotStatsPanel`, `StateTransitionsController`, `StateTransitionsDockWidget`.
 - `tests/` (gtest runners and the QRhi render harness), `benchmarks/` (`PJ_BUILD_DEMOS`).
 
 Derived series reach this module as ordinary datastore topics through the catalog
